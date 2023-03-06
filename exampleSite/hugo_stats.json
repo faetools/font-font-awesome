@@ -1,7 +1,39 @@
 {
   "htmlElements": {
-    "tags": null,
-    "classes": null,
+    "tags": [
+      "body",
+      "h1",
+      "head",
+      "html",
+      "i",
+      "li",
+      "link",
+      "meta",
+      "p",
+      "script",
+      "span",
+      "title",
+      "ul"
+    ],
+    "classes": [
+      "fa-clock",
+      "fa-clock-o",
+      "fa-facebook",
+      "fa-flag",
+      "fa-flag-o",
+      "fa-heart",
+      "fa-heart-o",
+      "fa-instagram",
+      "fa-odysee",
+      "fa-paper-plane",
+      "fa-paper-plane-o",
+      "fa-pinterest",
+      "fa-reddit",
+      "fa-send",
+      "fa-send-o",
+      "fa-solid",
+      "fa-youtube"
+    ],
     "ids": null
   }
 }
