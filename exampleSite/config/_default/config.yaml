@@ -1,0 +1,10 @@
+title: Example Font Awesome Site
+module:
+  imports:
+    - path: github.com/faetools/font-font-awesome
+languages:
+  en:
+    locale: en_US
+defaultContentLanguage: en
+build:
+  writeStats: true
