@@ -1,10 +1,7 @@
-module github.com/faetools/theme-podcast/exampleSite
+module github.com/faetools/font-font-awesome/exampleSite
 
 go 1.19
 
-replace github.com/faetools/theme-podcast => ../
+replace github.com/faetools/font-font-awesome => ../
 
-require (
-	github.com/faetools/font-font-awesome v0.0.0-20221221235405-aa8dc1705322 // indirect
-	github.com/faetools/theme-podcast v0.0.0-20230302095653-389df5de0c61 // indirect
-)
+require github.com/faetools/font-font-awesome v0.0.0-20230305231942-4fe7dbf0f511 // indirect
