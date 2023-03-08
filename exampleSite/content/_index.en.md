@@ -20,3 +20,8 @@ This is the home page.
 - {{< icon instagram >}}instagram{{< /icon >}}
 - {{< icon reddit >}}reddit{{< /icon >}}
 - {{< icon pinterest >}}pinterest{{< /icon >}}
+- {{< icon cow >}}cow{{< /icon >}}
+- {{< icon coffee >}}a coffe{{< /icon >}}
+- {{< icon newspaper >}}a newspaper{{< /icon >}}
+- {{< icon beef >}}beef is not a valid icon name{{< /icon >}}
+- {{< icon meat >}}meat is premium{{< /icon >}}
