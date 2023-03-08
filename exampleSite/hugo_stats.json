@@ -10,13 +10,13 @@
       "link",
       "meta",
       "p",
+      "script",
       "span",
       "title",
       "ul"
     ],
     "classes": [
       "fa-beef",
-      "fa-brands",
       "fa-clock",
       "fa-coffee",
       "fa-cow",
@@ -30,8 +30,9 @@
       "fa-paper-plane",
       "fa-pinterest",
       "fa-reddit",
-      "fa-solid",
-      "fa-youtube"
+      "fa-youtube",
+      "fab",
+      "fas"
     ],
     "ids": null
   }
