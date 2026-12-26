@@ -1,12 +1,4 @@
-Process to update:
-
-1. Go to https://fontawesome.com/download
-2. Download the latest version "Free For Web".
-3. Rename `all.css` to `font-font-awesome.css`, move into `assets/css`, replace `/webfonts/` with `/fonts/`.
-4. Rename `webfonts` to `fonts` and move into `assets`.
-
-# To Do
-
-- [ ] add shortcode(s)
-- [ ] rename to font-awesome because then it's not just a font
-- [ ] exampleSite
+---
+tagline: Font Awesome icons for a Hugo site
+---
+A Hugo module that brings the free icons of [Font Awesome](https://fontawesome.com) to a site: its fonts and stylesheet, which [module-css-bundler](https://github.com/faetools/module-css-bundler) bundles, and an `icon` shortcode that finds an icon by its name alone. Whether an icon is a brand's, and so of another font, is looked up.

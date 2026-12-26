@@ -6,7 +6,7 @@ The partials, shortcodes and render hooks of `github.com/faetools/font-font-awes
 ## Partials
 
 - [font-awesome/classes](#font-awesomeclasses) returns the classes of the Font Awesome icon a name gives, as an i element takes them: its style, as font-awesome/style finds it, and its class, as font-awesome/name finds it, as "fab fa-github".
-- [font-awesome/name](#font-awesomename) returns the Font Awesome class of the icon a name gives, as fa-github for "fab fa-github" or "GitHub": the name trimmed and lowered, without a leading fas, fab, fa-solid, fa-brands or fa-, with a hyphen for each space, and without a trailing -o, which Font Awesome 4 gave an outlined icon.
+- [font-awesome/name](#font-awesomename) returns the Font Awesome class of the icon a name gives, as fa-github for "fab fa-github" or "GitHub": the name trimmed and lowered, without a leading style, as fa, fas, far, fab or fa-solid, and without fa-, with a hyphen for each space, and without a trailing -o, which Font Awesome 4 gave an outlined icon.
 - [font-awesome/style](#font-awesomestyle) returns the style of the Font Awesome icon a class names, as font-awesome/name returns it: fab where it is a brand, such as fa-github, else fas.
 
 ### font-awesome/classes
@@ -25,9 +25,9 @@ Defined in [`layouts/partials/font-awesome/classes.html`](../layouts/partials/fo
 
 font-awesome/name returns the Font Awesome class of the icon a name gives,
 as fa-github for "fab fa-github" or "GitHub": the name trimmed and lowered,
-without a leading fas, fab, fa-solid, fa-brands or fa-, with a hyphen for
-each space, and without a trailing -o, which Font Awesome 4 gave an outlined
-icon. visa is cc-visa and send is paper-plane.
+without a leading style, as fa, fas, far, fab or fa-solid, and without fa-,
+with a hyphen for each space, and without a trailing -o, which Font Awesome 4
+gave an outlined icon. visa is cc-visa and send is paper-plane.
 
 Takes `string` as its dot.
 

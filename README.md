@@ -3,19 +3,35 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
-Process to update:
+<h3 align="center">Font Awesome icons for a Hugo site</h3>
 
-1. Go to https://fontawesome.com/download
-2. Download the latest version "Free For Web".
-3. Rename `all.css` to `font-font-awesome.css`, move into `assets/css`, replace `/webfonts/` with `/fonts/`.
-4. Rename `webfonts` to `fonts` and move into `assets`.
+A Hugo module that brings the free icons of [Font Awesome](https://fontawesome.com) to a site: its fonts and stylesheet, which [module-css-bundler](https://github.com/faetools/module-css-bundler) bundles, and an `icon` shortcode that finds an icon by its name alone. Whether an icon is a brand's, and so of another font, is looked up.
 
-# To Do
+## Usage
 
-- [ ] add shortcode(s)
-- [ ] rename to font-awesome because then it's not just a font
-- [ ] exampleSite
+Import the module in the site's configuration, and have the page's head render `head/css` of module-css-bundler:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/font-font-awesome
+```
+
+Then name an icon in any page, alone or followed by text:
+
+```
+{{< icon heart />}}
+{{< icon github >}}the code{{< /icon >}}
+{{< icon "fab fa-github" />}}
+```
+
+A template gets the classes of an icon from the partial `font-awesome/classes`:
+
+```html
+<i aria-hidden="true" class="{{ partial "font-awesome/classes" "github" }}"></i>
+```
 
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
