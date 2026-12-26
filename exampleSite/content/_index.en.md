@@ -25,3 +25,7 @@ This is the home page.
 - {{< icon newspaper >}}a newspaper{{< /icon >}}
 - {{< icon beef >}}beef is not a valid icon name{{< /icon >}}
 - {{< icon meat >}}meat is premium{{< /icon >}}
+- {{< icon "fa fa-star" >}}a star as Font Awesome 4 writes it{{< /icon >}}
+- {{< icon "far fa-bell" >}}a bell with its style{{< /icon >}}
+- {{< icon "fa-brands fa-github" >}}github with its style{{< /icon >}}
+- {{< icon name="cow" />}}
