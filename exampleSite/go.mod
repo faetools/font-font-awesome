@@ -6,5 +6,5 @@ replace github.com/faetools/font-font-awesome => ../
 
 require (
 	github.com/faetools/font-font-awesome v0.0.0-20230305231942-4fe7dbf0f511 // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20270101155451-071f54fc36d7 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20270101191119-c111aac12126 // indirect
 )
